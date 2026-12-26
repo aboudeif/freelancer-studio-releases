@@ -1,0 +1,20 @@
+{
+  "_comment": "EXAMPLE ONLY - a real latest.json is published as a release asset with each signed release. Signatures/URLs below are placeholders.",
+  "version": "0.6.0",
+  "notes": "What changed... (see release notes)",
+  "pub_date": "2026-12-26T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "<minisign signature>",
+      "url": "https://github.com/aboudeif/freelancer-studio-releases/releases/download/v0.6.0/Freelancer.Studio_0.6.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "<minisign signature>",
+      "url": "https://github.com/aboudeif/freelancer-studio-releases/releases/download/v0.6.0/Freelancer.Studio_0.6.0_aarch64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "<minisign signature>",
+      "url": "https://github.com/aboudeif/freelancer-studio-releases/releases/download/v0.6.0/freelancer-studio_0.6.0_amd64.AppImage.tar.gz"
+    }
+  }
+}
